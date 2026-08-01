@@ -1,1 +1,22 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=/Youjian/?cache-reset=1"><title>正在迁移到友间</title></head><body><p><a href="/Youjian/?cache-reset=1">打开友间</a></p></body></html>
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>正在迁移到友间</title>
+    <script>
+      (() => {
+        const match = location.pathname.match(
+          /(?:^|\/)invite\/([A-Za-z0-9_-]{40,128})\/?$/i,
+        );
+        const target = match
+          ? `/Youjian/invite/${match[1]}`
+          : '/Youjian/';
+        location.replace(`${target}?cache-reset=2`);
+      })();
+    </script>
+  </head>
+  <body>
+    <p><a href="/Youjian/?cache-reset=2">打开友间</a></p>
+  </body>
+</html>
